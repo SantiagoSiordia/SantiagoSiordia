@@ -6,6 +6,7 @@
 - 🚀 Pragmatic to the core — I optimize for shipping, for clarity, and for the person who maintains the code after me
 - 🎓 Teaching is my favorite multiplier: I've run courses and hands-on workshops because knowledge shouldn't live in one head
 - 🤝 Ask my teammates: relentlessly curious, easy to work with, and stubborn in the one way that matters — I don't leave problems unsolved
+- 📱 My apps are on the **[App Store](https://apps.apple.com/developer/santiago-gonzalez-siordia/id1811042345)**
 - 🌐 More about me at **[santisiordia.com](https://santisiordia.com)**
 
 ## 🛠️ Tech I work with
