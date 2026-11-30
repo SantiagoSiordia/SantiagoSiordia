@@ -6,8 +6,34 @@
 - 🚀 Pragmatic to the core — I optimize for shipping, for clarity, and for the person who maintains the code after me
 - 🎓 Teaching is my favorite multiplier: I've run courses and hands-on workshops because knowledge shouldn't live in one head
 - 🤝 Ask my teammates: relentlessly curious, easy to work with, and stubborn in the one way that matters — I don't leave problems unsolved
-- 📱 My apps are on the **[App Store](https://apps.apple.com/developer/santiago-gonzalez-siordia/id1811042345)**
 - 🌐 More about me at **[santisiordia.com](https://santisiordia.com)**
+
+## 📱 My apps
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <br />
+      <a href="https://apps.apple.com/app/id6837814940"><img src="./assets/app-taqueria.png" width="150" alt="Taquería app icon" /></a>
+      <h3>Taquería</h3>
+      <p>Start with one taco and a stand on the corner.<br />Tap, hire taqueros, and grow it while you're away.</p>
+      <a href="https://apps.apple.com/app/id6837814940"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="Download Taquería on the App Store" /></a>
+      <br /><br />
+    </td>
+    <td align="center" width="50%">
+      <br />
+      <a href="https://apps.apple.com/app/id6787786492"><img src="./assets/app-2048.png" width="150" alt="2048 — Daily Puzzle app icon" /></a>
+      <h3>2048 — Daily Puzzle</h3>
+      <p>The number puzzle that's hard to put down,<br />with one shared board for everyone each day.</p>
+      <a href="https://apps.apple.com/app/id6787786492"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="Download 2048 — Daily Puzzle on the App Store" /></a>
+      <br /><br />
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://apps.apple.com/developer/santiago-gonzalez-siordia/id1811042345"><b>See everything I've shipped on the App Store →</b></a>
+</p>
 
 ## 🛠️ Tech I work with
 
