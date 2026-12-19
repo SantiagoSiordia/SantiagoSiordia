@@ -1,0 +1,63 @@
+<!doctype html><meta charset="utf-8">
+<style>
+@font-face{font-family:"Baloo 2";font-weight:800;src:url(baloo2-800.woff)}
+@font-face{font-family:Nunito;font-weight:600;src:url(nunito-600.woff)}
+@font-face{font-family:Nunito;font-weight:800;src:url(nunito-800.woff)}
+html,body{margin:0;background:transparent}
+.card{width:846px;height:340px;border-radius:32px;overflow:hidden;position:relative;display:none;box-sizing:border-box}
+.left{position:absolute;left:44px;top:0;bottom:0;width:400px;display:flex;flex-direction:column;justify-content:center}
+.head{display:flex;align-items:center;gap:16px}
+.icon{width:76px;height:76px;border-radius:18px;box-shadow:0 6px 16px rgba(0,0,0,.25)}
+h1{margin:0;font-size:46px;line-height:1}
+h1 small{display:block;font-size:17px;margin-top:6px;letter-spacing:.02em}
+p{font-size:16.5px;line-height:1.4;margin:18px 0 20px}
+.badge{height:46px;align-self:flex-start}
+.phone{position:absolute;width:186px;border-radius:30px;border:6px solid #120a22;box-shadow:0 14px 30px rgba(0,0,0,.35)}
+.a{right:180px;top:44px;transform:rotate(-5deg);z-index:2}
+.b{right:20px;top:74px;transform:rotate(6deg)}
+
+/* Taquería */
+#taco{background:#231942;color:#FFF4E0;font-family:Nunito;font-weight:600}
+#taco h1{font-family:"Baloo 2";font-weight:800}
+#taco h1 small{font-family:Nunito;font-weight:800;color:#F5A623}
+#taco p{color:#D9CDE8}
+#taco .sun{position:absolute;right:-30px;top:60px;width:470px;height:470px;border-radius:50%;background:#6B2063}
+#taco .lights{position:absolute;left:0;top:0;width:100%}
+
+/* 2048 */
+#g2048{background:linear-gradient(120deg,#EDC22E,#F2A65A);color:#5d574f;font-family:-apple-system,"Helvetica Neue",sans-serif;font-weight:600}
+#g2048 h1{font-weight:800;color:#4d473f}
+#g2048 h1 small{font-weight:700;color:#7a5c12}
+#g2048 p{color:#5a4a22}
+#g2048 .phone{border-color:#4d473f}
+#g2048 .tile{position:absolute;border-radius:16px;background:rgba(255,255,255,.22)}
+</style>
+
+<div class="card" id="taco">
+  <div class="sun"></div>
+  <svg class="lights" viewBox="0 0 846 70"><path d="M-10 6 Q423 58 856 6" fill="none" stroke="#120a22" stroke-width="4"/>
+    <g stroke="#120a22" stroke-width="4">
+      <circle cx="60" cy="18" r="9" fill="#E4007C"/><circle cx="150" cy="26" r="9" fill="#F5A623"/><circle cx="240" cy="31" r="9" fill="#1FB5A8"/>
+      <circle cx="330" cy="34" r="9" fill="#FFF4E0"/><circle cx="423" cy="35" r="9" fill="#E4007C"/><circle cx="516" cy="34" r="9" fill="#F5A623"/>
+      <circle cx="606" cy="31" r="9" fill="#1FB5A8"/><circle cx="696" cy="26" r="9" fill="#FFF4E0"/><circle cx="786" cy="18" r="9" fill="#E4007C"/>
+    </g></svg>
+  <div class="left">
+    <div class="head"><img class="icon" src="taco-icon.png"><h1>Taquería<small>Your idle taco stand</small></h1></div>
+    <p>Start with one taco and a stand on the corner. Tap, hire taqueros, and grow it while you're away.</p>
+    <img class="badge" src="badge.svg">
+  </div>
+  <img class="phone a" src="taco-a.png"><img class="phone b" src="taco-b.png">
+</div>
+
+<div class="card" id="g2048">
+  <div class="tile" style="width:150px;height:150px;right:330px;top:-50px"></div>
+  <div class="tile" style="width:110px;height:110px;right:-30px;top:-30px"></div>
+  <div class="tile" style="width:90px;height:90px;right:400px;bottom:-30px"></div>
+  <div class="left">
+    <div class="head"><img class="icon" src="2048-icon.png"><h1>2048<small>Daily Puzzle</small></h1></div>
+    <p>The number puzzle that's hard to put down, with one shared board for everyone each day.</p>
+    <img class="badge" src="badge.svg">
+  </div>
+  <img class="phone a" src="2048-a.png"><img class="phone b" src="2048-b.png">
+</div>
+<script>document.getElementById(location.hash.slice(1)).style.display="block"</script>
