@@ -11,7 +11,9 @@
 ## 📱 My apps
 
 <p align="center">
-  <a href="https://apps.apple.com/app/id6837814940"><img src="./assets/card-taqueria.png" width="846" alt="Taquería: your idle taco stand. Start with one taco and a stand on the corner. Tap, hire taqueros, and grow it while you're away. Download on the App Store." /></a>
+  <a href="https://taqueria.santisiordia.com/"><img src="./assets/card-taqueria.png" width="846" alt="Taquería: your idle taco stand. Start with one taco and a stand on the corner. Tap, hire taqueros, and grow it while you're away. Get it on the App Store and Google Play." /></a>
+  <br />
+  <a href="https://apps.apple.com/app/id6837814940"><b>App Store</b></a> · <a href="https://play.google.com/store/apps/details?id=com.santisiordia.taqueria.game"><b>Google Play</b></a>
 </p>
 <p align="center">
   <a href="https://apps.apple.com/app/id6787786492"><img src="./assets/card-2048.png" width="846" alt="2048 — Daily Puzzle: the number puzzle that's hard to put down, with one shared board for everyone each day. Download on the App Store." /></a>
