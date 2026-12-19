@@ -16,13 +16,14 @@
   <a href="https://apps.apple.com/us/app/taquer%C3%ADa/id6837814940"><b>App Store</b></a> · <a href="https://play.google.com/store/apps/details?id=com.santisiordia.taqueria.game"><b>Google Play</b></a>
 </p>
 <p align="center">
-  <a href="https://apps.apple.com/us/app/2048-daily-puzzle/id6787786492"><img src="./assets/card-2048.png" width="846" alt="2048 — Daily Puzzle: the number puzzle that's hard to put down, with one shared board for everyone each day. Get it on the App Store and Google Play." /></a>
+  <a href="https://2048.santisiordia.com/"><img src="./assets/card-2048.png" width="846" alt="2048 — Daily Puzzle: the number puzzle that's hard to put down, with one shared board for everyone each day. Get it on the App Store and Google Play." /></a>
   <br />
   <a href="https://apps.apple.com/us/app/2048-daily-puzzle/id6787786492"><b>App Store</b></a> · <a href="https://play.google.com/store/apps/details?id=com.siocraft.game2048"><b>Google Play</b></a>
 </p>
 
 <p align="center">
-  <a href="https://apps.apple.com/developer/santiago-gonzalez-siordia/id1811042345"><b>See everything I've shipped on the App Store →</b></a>
+  <a href="https://apps.apple.com/developer/santiago-gonzalez-siordia/id1811042345"><img src="./assets/all-app-store.png" width="49%" alt="All my apps for iPhone on the App Store" /></a>
+  <a href="https://play.google.com/store/apps/developer?id=Santiago+Siordia"><img src="./assets/all-google-play.png" width="49%" alt="All my apps for Android on Google Play" /></a>
 </p>
 
 ## 🛠️ Tech I work with

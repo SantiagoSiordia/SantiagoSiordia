@@ -32,6 +32,19 @@ p{font-size:16.5px;line-height:1.4;margin:18px 0 20px}
 #g2048 p{color:#5a4a22}
 #g2048 .phone{border-color:#4d473f}
 #g2048 .tile{position:absolute;border-radius:16px;background:rgba(255,255,255,.22)}
+
+/* All my apps: one small card per store */
+.all{width:417px;height:120px;border-radius:26px;color:#fff;font-family:-apple-system,"Helvetica Neue",sans-serif;align-items:center;padding:0 20px;gap:14px}
+.all .icons{position:relative;width:86px;height:64px;flex:none}
+.all .icons img{position:absolute;width:56px;height:56px;border-radius:13px;box-shadow:0 5px 12px rgba(0,0,0,.3)}
+.all .icons img:first-child{left:0;top:0;transform:rotate(-8deg)}
+.all .icons img:last-child{left:32px;top:8px;transform:rotate(7deg)}
+.all div.t{flex:1;font-size:21px;font-weight:800;line-height:1.15}
+.all div.t small{display:block;font-size:13px;font-weight:600;opacity:.85;margin-top:3px}
+.all .badge{height:42px;align-self:center;flex:none}
+#allios{background:linear-gradient(135deg,#2AA9FF,#0A5FE0)}
+#allplay{background:linear-gradient(135deg,#12C48B,#0A7F68)}
+.all .dot{position:absolute;border-radius:50%;background:rgba(255,255,255,.13)}
 </style>
 
 <div class="card" id="taco">
@@ -61,4 +74,16 @@ p{font-size:16.5px;line-height:1.4;margin:18px 0 20px}
   </div>
   <img class="phone a" src="2048-a.png"><img class="phone b" src="2048-b.png">
 </div>
-<script>document.getElementById(location.hash.slice(1)).style.display="block"</script>
+<div class="card all" id="allios">
+  <div class="dot" style="width:150px;height:150px;right:-40px;top:-70px"></div><div class="dot" style="width:90px;height:90px;left:130px;bottom:-55px"></div>
+  <div class="icons"><img src="taco-icon.png"><img src="2048-icon.png"></div>
+  <div class="t">All my apps<small>iPhone</small></div>
+  <img class="badge" src="badge.svg">
+</div>
+<div class="card all" id="allplay">
+  <div class="dot" style="width:150px;height:150px;right:-40px;top:-70px"></div><div class="dot" style="width:90px;height:90px;left:130px;bottom:-55px"></div>
+  <div class="icons"><img src="taco-icon.png"><img src="2048-icon.png"></div>
+  <div class="t">All my apps<small>Android</small></div>
+  <img class="badge" src="play.png">
+</div>
+<script>document.getElementById(location.hash.slice(1)).style.display=location.hash.indexOf("all")==1?"flex":"block"</script>
