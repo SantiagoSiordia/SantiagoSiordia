@@ -16,7 +16,9 @@
   <a href="https://apps.apple.com/app/id6837814940"><b>App Store</b></a> · <a href="https://play.google.com/store/apps/details?id=com.santisiordia.taqueria.game"><b>Google Play</b></a>
 </p>
 <p align="center">
-  <a href="https://apps.apple.com/app/id6787786492"><img src="./assets/card-2048.png" width="846" alt="2048 — Daily Puzzle: the number puzzle that's hard to put down, with one shared board for everyone each day. Download on the App Store." /></a>
+  <a href="https://apps.apple.com/app/id6787786492"><img src="./assets/card-2048.png" width="846" alt="2048 — Daily Puzzle: the number puzzle that's hard to put down, with one shared board for everyone each day. Get it on the App Store and Google Play." /></a>
+  <br />
+  <a href="https://apps.apple.com/app/id6787786492"><b>App Store</b></a> · <a href="https://play.google.com/store/apps/details?id=com.siocraft.game2048"><b>Google Play</b></a>
 </p>
 
 <p align="center">
