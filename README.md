@@ -30,6 +30,14 @@
 
 AI is part of how I design, write and review software every day.
 
+I'm **Claude certified** by Anthropic, the company behind Claude, as both a **Developer** and an **Associate**. The first covers building and shipping apps and agents on Claude; the second covers putting it to work on everyday business tasks and using it responsibly.
+
+<p align="center">
+  <a href="https://www.credly.com/users/santiagosiordia/badges"><img src="./assets/ai-certs.png" width="846" alt="Claude Certified by Anthropic. Developer, Foundations: agents, Claude API, MCP servers, evaluation. Associate, Foundations: prompting, model selection, responsible AI." /></a>
+  <br />
+  Verify on Credly: <a href="https://www.credly.com/badges/d0aed5fa-2e18-46d6-b7d0-8c9be22034d9"><b>Developer – Foundations</b></a> · <a href="https://www.credly.com/badges/b494fc67-2350-4d1e-a2f9-ec4effbc081a"><b>Associate – Foundations</b></a>
+</p>
+
 <p align="center">
   <img src="./assets/ai-tools.png" width="846" alt="The AI tools I build with. Claude Code: a terminal agent that reads a whole project, plans the change, writes the code and runs the tests. Cursor: a code editor with AI built in. GitHub Copilot: suggests the next lines while you type. OpenAI Codex: takes a task, works on it on its own and comes back with code to review. OpenCode: an open source terminal agent that lets you choose the AI model. Trae: an editor that can build a feature from a plain-language description." />
 </p>
