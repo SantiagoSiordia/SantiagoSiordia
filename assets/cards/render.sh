@@ -12,3 +12,6 @@ for id in aws python typescript react nodejs postgresql; do
     --force-device-scale-factor=2 --window-size=417,150 --default-background-color=00000000 \
     --screenshot="$PWD/../tech-$id.png" "file://$PWD/tech.html#$id" 2>/dev/null
 done
+"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --hide-scrollbars \
+  --force-device-scale-factor=2 --window-size=846,930 --default-background-color=00000000 \
+  --screenshot="$PWD/../ai-tools.png" "file://$PWD/ai-tools.html" 2>/dev/null

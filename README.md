@@ -26,6 +26,14 @@
   <a href="https://play.google.com/store/apps/developer?id=Santiago+Siordia"><img src="./assets/all-google-play.png" width="49%" alt="All my apps for Android on Google Play" /></a>
 </p>
 
+## 🤖 AI tooling
+
+AI is part of how I design, write and review software every day.
+
+<p align="center">
+  <img src="./assets/ai-tools.png" width="846" alt="The AI tools I build with. Claude Code: a terminal agent that reads a whole project, plans the change, writes the code and runs the tests. Cursor: a code editor with AI built in. GitHub Copilot: suggests the next lines while you type. OpenAI Codex: takes a task, works on it on its own and comes back with code to review. OpenCode: an open source terminal agent that lets you choose the AI model. Trae: an editor that can build a feature from a plain-language description." />
+</p>
+
 ## 🛠️ Tech I work with
 
 <table>
@@ -67,26 +75,6 @@ And the rest of my toolbox:
 
 ![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSIjZmZmZmZmIiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNNDMuOTgzIDQuNjUzYTUuOTExIDUuOTExIDAgMDE1LjYgNC4wMjJsMzUuOTEgMTA2LjM5NmE1LjkxMSA1LjkxMSAwIDAxLTUuNjAzIDcuODAyaDQxLjM4YTUuOTE3IDUuOTE3IDAgMDA0LjgtMi40NjUgNS45MDkgNS45MDkgMCAwMC43OTgtNS4zNEw5MC45NjEgOC42NzJhNS45MSA1LjkxIDAgMDAtNS42MDItNC4wMjJ6bS0xLjMzNi40NzhhNS45MiA1LjkyIDAgMDAtNS42MSA0LjAyOUwxLjEzMiAxMTUuNTVhNS45MSA1LjkxIDAgMDA1LjYgNy44aDI4Ljg5M2MxLjIzOSAwIDIuNDQ2LS40MSAzLjQ1Mi0xLjExM2E1LjkyMyA1LjkyMyAwIDAwMi4xNTctMi45MTZsNy4wMTktMjAuNzEtMTMuNDExLTEyLjg1N2MtLjI0Ni0uMjczLTEuMzUzLTIuMjc0LS4zNjktNC4wMDIgMS4xMDgtMS42NTkgMi45NTUtMS42NTkgMi45NTUtMS42NTloMTcuMjg1bDkuMDc0LTI2LjE0NUw0OC4yNzQgOC4zMjFjLS4wNDItLjIwNS0uOTE0LTEuMzY1LTIuMjgxLTIuMjgtMS4zNy0uOTE1LTMuMzQ1LS45MDktMy4zNDUtLjkwOXptLTQuODggNzUuNzRhMi43MjQgMi43MjQgMCAwMC0xLjg2IDQuNzE4bDM3LjgzIDM1LjMxYzEuMTAxIDEuMDMgMi41MDIgMS42MzEgNC4wMDcgMS42MzEgMCAwIDEuMjgyLjA2OCAyLjA1NS0uMDMzIDEuODE3LS4yNzMgMy41MjUtMS43NjggNC4wOS0yLjM5IDEuNDU3LTEuOTM5Ljc5NC00Ljk1Ljc5NC00Ljk1bC0xMS40NS0zNC4yOHoiIC8%2BPC9zdmc%2BCg%3D%3D)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-
-**AI tooling**
-
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)
-![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white)
-![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-24292E?style=flat-square&logo=githubcopilot&logoColor=white)
-![OpenAI Codex](https://img.shields.io/badge/OpenAI_Codex-412991?style=flat-square&logoColor=white)
-![OpenCode](https://img.shields.io/badge/OpenCode-000000?style=flat-square&logo=opencode&logoColor=white)
-![Trae](https://img.shields.io/badge/Trae-EF3E38?style=flat-square&logoColor=white)
-
-## 📊 Stats
-
-<p>
-  <img src="./profile-summary-card-output/default/3-stats.svg" alt="GitHub stats" height="180" />
-  <img src="./profile-summary-card-output/default/1-repos-per-language.svg" alt="Top languages" height="180" />
-</p>
-<p>
-  <img src="./profile-summary-card-output/default/2-most-commit-language.svg" alt="Most committed languages" height="180" />
-  <img src="./profile-summary-card-output/default/4-productive-time.svg" alt="Productive time" height="180" />
-</p>
 
 ---
 
